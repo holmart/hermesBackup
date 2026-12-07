@@ -22,15 +22,15 @@
       "schedule_display": "0 4 * * *",
       "repeat": {
         "times": null,
-        "completed": 109
+        "completed": 110
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-07T14:04:59.019605+00:00",
-      "next_run_at": "2026-12-07T04:00:00+00:00",
-      "last_run_at": "2026-12-06T04:00:20.011877+00:00",
+      "next_run_at": "2026-12-08T04:00:00+00:00",
+      "last_run_at": "2026-12-07T04:00:23.723858+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -46,9 +46,9 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-06T04:00:00+00:00",
-        "dispatched_at": "2026-12-06T04:00:13.328749+00:00",
-        "lateness_seconds": 13.3,
+        "scheduled_at": "2026-12-07T04:00:00+00:00",
+        "dispatched_at": "2026-12-07T04:00:16.660783+00:00",
+        "lateness_seconds": 16.7,
         "kind": "on_time"
       },
       "failure_streak": 0
@@ -78,15 +78,15 @@
       "schedule_display": "*/30 * * * *",
       "repeat": {
         "times": null,
-        "completed": 5211
+        "completed": 5259
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-19T20:50:22.091944+00:00",
-      "next_run_at": "2026-12-06T10:00:00+00:00",
-      "last_run_at": "2026-12-06T09:30:15.545718+00:00",
+      "next_run_at": "2026-12-07T10:00:00+00:00",
+      "last_run_at": "2026-12-07T09:30:18.971345+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -96,9 +96,9 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-06T09:30:00+00:00",
-        "dispatched_at": "2026-12-06T09:30:13.328745+00:00",
-        "lateness_seconds": 13.3,
+        "scheduled_at": "2026-12-07T09:30:00+00:00",
+        "dispatched_at": "2026-12-07T09:30:16.660788+00:00",
+        "lateness_seconds": 16.7,
         "kind": "on_time"
       },
       "failure_streak": 0
@@ -128,15 +128,15 @@
       "schedule_display": "0 9 * * 1",
       "repeat": {
         "times": null,
-        "completed": 15
+        "completed": 16
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-22T09:33:32.528604+00:00",
-      "next_run_at": "2026-12-07T09:00:00+00:00",
-      "last_run_at": "2026-11-30T09:00:23.088888+00:00",
+      "next_run_at": "2026-12-14T09:00:00+00:00",
+      "last_run_at": "2026-12-07T09:00:28.449774+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -152,9 +152,9 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T09:00:00+00:00",
-        "dispatched_at": "2026-11-30T09:00:13.329392+00:00",
-        "lateness_seconds": 13.3,
+        "scheduled_at": "2026-12-07T09:00:00+00:00",
+        "dispatched_at": "2026-12-07T09:00:16.661475+00:00",
+        "lateness_seconds": 16.7,
         "kind": "on_time"
       },
       "failure_streak": 0
@@ -240,15 +240,15 @@
       "schedule_display": "0 * * * *",
       "repeat": {
         "times": null,
-        "completed": 2339
+        "completed": 2363
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-30T22:18:32.655185+00:00",
-      "next_run_at": "2026-12-06T10:00:00+00:00",
-      "last_run_at": "2026-12-06T09:00:16.201366+00:00",
+      "next_run_at": "2026-12-07T10:00:00+00:00",
+      "last_run_at": "2026-12-07T09:00:21.216977+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -258,13 +258,107 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-06T09:00:00+00:00",
-        "dispatched_at": "2026-12-06T09:00:13.328769+00:00",
-        "lateness_seconds": 13.3,
+        "scheduled_at": "2026-12-07T09:00:00+00:00",
+        "dispatched_at": "2026-12-07T09:00:16.661475+00:00",
+        "lateness_seconds": 16.7,
         "kind": "on_time"
       },
       "failure_streak": 0
+    },
+    {
+      "id": "e9c107d608e9",
+      "name": "post-diario-meta",
+      "prompt": "Flujo diario del skill meta-social-publisher para SIF Agent. 1) Averigua el dia de la semana en hora de Colombia y sigue la serie y el formato del calendario semanal del skill (lunes y miercoles pueden ser carrusel desde el blog con blog-list, blog-fetch y carousel; los demas dias imagen unica con draft). 2) Revisa el historial y el informe de metricas mas reciente, y elige un tema que no se haya usado en las ultimas dos semanas, rotando verticales. 3) Redacta el texto con las reglas del skill: usa solo informacion verificable del articulo o del producto, sin cifras ni clientes inventados. Facebook lleva la URL con UTM e Instagram dice link en la bio. 4) Crea el borrador. 5) Revisa la imagen o la portada: si hay manos o objetos deformados, mas de un celular en las manos o texto ilegible, regenera (maximo 3 intentos). 6) Entrega en este chat: formato, texto completo, URLs de las imagenes y el id del borrador, y termina con: Responde \"publica ID\" para publicar en Facebook e Instagram, o dime que cambiar. NO publiques nada en este job: la publicacion solo ocurre cuando el usuario lo confirme en el chat.",
+      "skills": [
+        "meta-social-publisher"
+      ],
+      "skill": "meta-social-publisher",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 14 * * *",
+        "display": "0 14 * * *"
+      },
+      "schedule_display": "0 14 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-12-07T01:57:04.839221+00:00",
+      "next_run_at": "2026-12-07T14:00:00+00:00",
+      "last_run_at": "2026-12-07T01:59:05.279169+00:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "telegram",
+      "origin": null,
+      "enabled_toolsets": null,
+      "workdir": null,
+      "fire_claim": null,
+      "canonical_completions": [
+        "c7792a6846e54b5793c37710c7687c86"
+      ]
+    },
+    {
+      "id": "dbdf0974b299",
+      "name": "informe-semanal-redes",
+      "prompt": "Informe semanal de redes sociales de SIF Agent. Ejecuta con el skill meta-social-publisher: python3 ~/.hermes/skills/meta-social-publisher/scripts/meta_social.py insights --days 7. Resume en un mensaje corto para Telegram: seguidores de Instagram y Facebook, las publicaciones de la semana ordenadas por guardados, compartidos y comentarios, y que tema o formato funciono mejor. Si el informe trae avisos de datos no disponibles, mencionalos al final. No concluyas con menos de 4 publicaciones en el periodo. Cierra con 3 temas o formatos sugeridos para la semana siguiente. No modifiques topics.md ni publiques nada.",
+      "skills": [
+        "meta-social-publisher"
+      ],
+      "skill": "meta-social-publisher",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 14 * * 1",
+        "display": "0 14 * * 1"
+      },
+      "schedule_display": "0 14 * * 1",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-12-07T02:16:31.746024+00:00",
+      "next_run_at": "2026-12-07T14:00:00+00:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "telegram",
+      "origin": null,
+      "enabled_toolsets": null,
+      "workdir": null
     }
   ],
-  "updated_at": "2026-12-06T09:30:15.557522+00:00"
+  "updated_at": "2026-12-07T09:30:18.983247+00:00"
 }
