@@ -22,15 +22,15 @@
       "schedule_display": "0 4 * * *",
       "repeat": {
         "times": null,
-        "completed": 110
+        "completed": 111
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-07T14:04:59.019605+00:00",
-      "next_run_at": "2026-12-08T04:00:00+00:00",
-      "last_run_at": "2026-12-07T04:00:23.723858+00:00",
+      "next_run_at": "2026-12-09T04:00:00+00:00",
+      "last_run_at": "2026-12-08T04:00:23.750571+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -46,8 +46,8 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-07T04:00:00+00:00",
-        "dispatched_at": "2026-12-07T04:00:16.660783+00:00",
+        "scheduled_at": "2026-12-08T04:00:00+00:00",
+        "dispatched_at": "2026-12-08T04:00:16.660662+00:00",
         "lateness_seconds": 16.7,
         "kind": "on_time"
       },
@@ -78,15 +78,15 @@
       "schedule_display": "*/30 * * * *",
       "repeat": {
         "times": null,
-        "completed": 5259
+        "completed": 5307
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-19T20:50:22.091944+00:00",
-      "next_run_at": "2026-12-07T10:00:00+00:00",
-      "last_run_at": "2026-12-07T09:30:18.971345+00:00",
+      "next_run_at": "2026-12-08T10:00:00+00:00",
+      "last_run_at": "2026-12-08T09:30:18.868157+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -96,8 +96,8 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-07T09:30:00+00:00",
-        "dispatched_at": "2026-12-07T09:30:16.660788+00:00",
+        "scheduled_at": "2026-12-08T09:30:00+00:00",
+        "dispatched_at": "2026-12-08T09:30:16.660701+00:00",
         "lateness_seconds": 16.7,
         "kind": "on_time"
       },
@@ -184,15 +184,15 @@
       "schedule_display": "0 6 * * 2,5",
       "repeat": {
         "times": null,
-        "completed": 30
+        "completed": 31
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-27T21:59:41.551882+00:00",
-      "next_run_at": "2026-12-08T06:00:00+00:00",
-      "last_run_at": "2026-12-04T06:00:19.659764+00:00",
+      "next_run_at": "2026-12-11T06:00:00+00:00",
+      "last_run_at": "2026-12-08T06:00:23.920511+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -208,9 +208,9 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-04T06:00:00+00:00",
-        "dispatched_at": "2026-12-04T06:00:13.328848+00:00",
-        "lateness_seconds": 13.3,
+        "scheduled_at": "2026-12-08T06:00:00+00:00",
+        "dispatched_at": "2026-12-08T06:00:16.660774+00:00",
+        "lateness_seconds": 16.7,
         "kind": "on_time"
       },
       "failure_streak": 0
@@ -240,15 +240,15 @@
       "schedule_display": "0 * * * *",
       "repeat": {
         "times": null,
-        "completed": 2363
+        "completed": 2387
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-30T22:18:32.655185+00:00",
-      "next_run_at": "2026-12-07T10:00:00+00:00",
-      "last_run_at": "2026-12-07T09:00:21.216977+00:00",
+      "next_run_at": "2026-12-08T10:00:00+00:00",
+      "last_run_at": "2026-12-08T09:00:19.526981+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -258,8 +258,8 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-07T09:00:00+00:00",
-        "dispatched_at": "2026-12-07T09:00:16.661475+00:00",
+        "scheduled_at": "2026-12-08T09:00:00+00:00",
+        "dispatched_at": "2026-12-08T09:00:16.660640+00:00",
         "lateness_seconds": 16.7,
         "kind": "on_time"
       },
@@ -268,7 +268,7 @@
     {
       "id": "e9c107d608e9",
       "name": "post-diario-meta",
-      "prompt": "Flujo diario del skill meta-social-publisher para SIF Agent. 1) Averigua el dia de la semana en hora de Colombia y sigue la serie y el formato del calendario semanal del skill (lunes y miercoles pueden ser carrusel desde el blog con blog-list, blog-fetch y carousel; los demas dias imagen unica con draft). 2) Revisa el historial y el informe de metricas mas reciente, y elige un tema que no se haya usado en las ultimas dos semanas, rotando verticales. 3) Redacta el texto con las reglas del skill: usa solo informacion verificable del articulo o del producto, sin cifras ni clientes inventados. Facebook lleva la URL con UTM e Instagram dice link en la bio. 4) Crea el borrador. 5) Revisa la imagen o la portada: si hay manos o objetos deformados, mas de un celular en las manos o texto ilegible, regenera (maximo 3 intentos). 6) Entrega en este chat: formato, texto completo, URLs de las imagenes y el id del borrador, y termina con: Responde \"publica ID\" para publicar en Facebook e Instagram, o dime que cambiar. NO publiques nada en este job: la publicacion solo ocurre cuando el usuario lo confirme en el chat.",
+      "prompt": "Flujo diario del skill meta-social-publisher para SIF Agent. 1) Averigua el dia de la semana en hora de Colombia y sigue la serie y el formato del calendario semanal del skill: lunes carrusel desde el blog; martes imagen; MIERCOLES REEL NARRADO a partir del carrusel del lunes; jueves plantilla o campo; VIERNES REEL NARRADO DE PRODUCTO; sabado y domingo imagen unica. 2) Para los Reels sigue la seccion Reels narrados del skill: una frase por diapositiva (maximo 11 palabras), sin voseo, sin mencionar los dias de la prueba gratuita, y usa siempre --verify. 3) Revisa el historial y el informe de metricas mas reciente y elige un tema que no se haya usado en las ultimas dos semanas, rotando verticales. 4) Redacta los textos solo con informacion verificable del articulo o del producto, sin cifras ni clientes inventados; Facebook lleva la URL con UTM e Instagram dice link en la bio. 5) Crea el borrador. 6) Revisa la imagen o portada: si hay manos o objetos deformados, mas de un celular o texto ilegible, regenera (maximo 3 intentos). Si el script rechaza el texto por voseo, reescribelo con tu y repite. 7) Entrega en este chat: formato, texto completo, URLs, id del borrador, duracion y resultado de la verificacion de audio si es Reel, y termina con: Responde \"publica ID\" para publicar en Facebook e Instagram, o dime que cambiar. NO publiques nada en este job: la publicacion solo ocurre cuando el usuario lo confirme en el chat.",
       "skills": [
         "meta-social-publisher"
       ],
@@ -290,15 +290,15 @@
       "schedule_display": "0 14 * * *",
       "repeat": {
         "times": null,
-        "completed": 0
+        "completed": 1
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-12-07T01:57:04.839221+00:00",
-      "next_run_at": "2026-12-07T14:00:00+00:00",
-      "last_run_at": "2026-12-07T01:59:05.279169+00:00",
+      "next_run_at": "2026-12-08T14:00:00+00:00",
+      "last_run_at": "2026-12-07T14:05:01.870470+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -311,8 +311,14 @@
       "workdir": null,
       "fire_claim": null,
       "canonical_completions": [
-        "c7792a6846e54b5793c37710c7687c86"
-      ]
+        "dab4541f28634fd49a8a8c68ed5dd36b"
+      ],
+      "last_dispatch": {
+        "scheduled_at": "2026-12-07T14:00:00+00:00",
+        "dispatched_at": "2026-12-07T14:00:16.660996+00:00",
+        "lateness_seconds": 16.7,
+        "kind": "on_time"
+      }
     },
     {
       "id": "dbdf0974b299",
@@ -339,14 +345,67 @@
       "schedule_display": "0 14 * * 1",
       "repeat": {
         "times": null,
-        "completed": 0
+        "completed": 1
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-12-07T02:16:31.746024+00:00",
-      "next_run_at": "2026-12-07T14:00:00+00:00",
+      "next_run_at": "2026-12-14T14:00:00+00:00",
+      "last_run_at": "2026-12-07T14:01:02.544226+00:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "telegram",
+      "origin": null,
+      "enabled_toolsets": null,
+      "workdir": null,
+      "last_dispatch": {
+        "scheduled_at": "2026-12-07T14:00:00+00:00",
+        "dispatched_at": "2026-12-07T14:00:16.660996+00:00",
+        "lateness_seconds": 16.7,
+        "kind": "on_time"
+      },
+      "fire_claim": null,
+      "canonical_completions": [
+        "75abf809dfb444ec9cb64f078e248200"
+      ]
+    },
+    {
+      "id": "80b12720ad00",
+      "name": "publicar-reel-decreto-1843",
+      "prompt": "",
+      "skills": [],
+      "skill": null,
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": "publicar_reel_decreto_1843.sh",
+      "no_agent": true,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "once",
+        "run_at": "2026-12-08T16:30:00+00:00",
+        "display": "once at 2026-12-08 16:30"
+      },
+      "schedule_display": "once at 2026-12-08 16:30",
+      "repeat": {
+        "times": 1,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-12-07T13:37:18.343739+00:00",
+      "next_run_at": "2026-12-08T16:30:00+00:00",
       "last_run_at": null,
       "last_status": null,
       "last_error": null,
@@ -360,5 +419,5 @@
       "workdir": null
     }
   ],
-  "updated_at": "2026-12-07T09:30:18.983247+00:00"
+  "updated_at": "2026-12-08T09:30:18.879098+00:00"
 }
