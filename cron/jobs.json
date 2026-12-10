@@ -24,9 +24,9 @@
         "times": null,
         "completed": 112
       },
-      "enabled": true,
-      "state": "scheduled",
-      "paused_at": null,
+      "enabled": false,
+      "state": "paused",
+      "paused_at": "2026-12-09T13:02:58.169516+00:00",
       "paused_reason": null,
       "created_at": "2026-08-07T14:04:59.019605+00:00",
       "next_run_at": "2026-12-10T04:00:00+00:00",
@@ -78,15 +78,15 @@
       "schedule_display": "*/30 * * * *",
       "repeat": {
         "times": null,
-        "completed": 5355
+        "completed": 5403
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-19T20:50:22.091944+00:00",
-      "next_run_at": "2026-12-09T10:00:00+00:00",
-      "last_run_at": "2026-12-09T09:30:18.962929+00:00",
+      "next_run_at": "2026-12-10T10:00:00+00:00",
+      "last_run_at": "2026-12-10T09:30:18.913145+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -96,8 +96,8 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-09T09:30:00+00:00",
-        "dispatched_at": "2026-12-09T09:30:16.660736+00:00",
+        "scheduled_at": "2026-12-10T09:30:00+00:00",
+        "dispatched_at": "2026-12-10T09:30:16.660823+00:00",
         "lateness_seconds": 16.7,
         "kind": "on_time"
       },
@@ -186,9 +186,9 @@
         "times": null,
         "completed": 31
       },
-      "enabled": true,
-      "state": "scheduled",
-      "paused_at": null,
+      "enabled": false,
+      "state": "paused",
+      "paused_at": "2026-12-09T13:02:59.683297+00:00",
       "paused_reason": null,
       "created_at": "2026-08-27T21:59:41.551882+00:00",
       "next_run_at": "2026-12-11T06:00:00+00:00",
@@ -240,15 +240,15 @@
       "schedule_display": "0 * * * *",
       "repeat": {
         "times": null,
-        "completed": 2411
+        "completed": 2435
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-30T22:18:32.655185+00:00",
-      "next_run_at": "2026-12-09T10:00:00+00:00",
-      "last_run_at": "2026-12-09T09:00:19.740039+00:00",
+      "next_run_at": "2026-12-10T10:00:00+00:00",
+      "last_run_at": "2026-12-10T09:00:19.779108+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -258,8 +258,8 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-09T09:00:00+00:00",
-        "dispatched_at": "2026-12-09T09:00:16.664202+00:00",
+        "scheduled_at": "2026-12-10T09:00:00+00:00",
+        "dispatched_at": "2026-12-10T09:00:16.661829+00:00",
         "lateness_seconds": 16.7,
         "kind": "on_time"
       },
@@ -284,21 +284,21 @@
       "context_from": null,
       "schedule": {
         "kind": "cron",
-        "expr": "0 14 * * *",
-        "display": "0 14 * * *"
+        "expr": "0 14 * * 1-5",
+        "display": "0 14 * * 1-5"
       },
-      "schedule_display": "0 14 * * *",
+      "schedule_display": "0 14 * * 1-5",
       "repeat": {
         "times": null,
-        "completed": 2
+        "completed": 3
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-12-07T01:57:04.839221+00:00",
-      "next_run_at": "2026-12-09T14:00:00+00:00",
-      "last_run_at": "2026-12-08T14:03:01.680175+00:00",
+      "next_run_at": "2026-12-10T14:00:00+00:00",
+      "last_run_at": "2026-12-09T14:06:29.719433+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -311,11 +311,11 @@
       "workdir": null,
       "fire_claim": null,
       "canonical_completions": [
-        "41db66ef0b064dc8ab81ae12916cf0ee"
+        "8f58e95cec824a0fbdb5d683fd07ab24"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-12-08T14:00:00+00:00",
-        "dispatched_at": "2026-12-08T14:00:16.660497+00:00",
+        "scheduled_at": "2026-12-09T14:00:00+00:00",
+        "dispatched_at": "2026-12-09T14:00:16.662091+00:00",
         "lateness_seconds": 16.7,
         "kind": "on_time"
       }
@@ -421,5 +421,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-09T09:30:18.974754+00:00"
+  "updated_at": "2026-12-10T09:30:18.925007+00:00"
 }
