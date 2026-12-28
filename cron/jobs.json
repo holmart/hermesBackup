@@ -78,15 +78,15 @@
       "schedule_display": "*/30 * * * *",
       "repeat": {
         "times": null,
-        "completed": 6219
+        "completed": 6267
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-19T20:50:22.091944+00:00",
-      "next_run_at": "2026-12-27T10:00:00+00:00",
-      "last_run_at": "2026-12-27T09:30:26.486539+00:00",
+      "next_run_at": "2026-12-28T10:00:00+00:00",
+      "last_run_at": "2026-12-28T09:30:26.553780+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -96,8 +96,8 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-27T09:30:00+00:00",
-        "dispatched_at": "2026-12-27T09:30:24.353743+00:00",
+        "scheduled_at": "2026-12-28T09:30:00+00:00",
+        "dispatched_at": "2026-12-28T09:30:24.353629+00:00",
         "lateness_seconds": 24.4,
         "kind": "on_time"
       },
@@ -128,15 +128,15 @@
       "schedule_display": "0 9 * * 1",
       "repeat": {
         "times": null,
-        "completed": 18
+        "completed": 19
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-22T09:33:32.528604+00:00",
-      "next_run_at": "2026-12-28T09:00:00+00:00",
-      "last_run_at": "2026-12-21T09:00:25.566016+00:00",
+      "next_run_at": "2027-01-04T09:00:00+00:00",
+      "last_run_at": "2026-12-28T09:00:34.771921+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -152,9 +152,9 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-21T09:00:00+00:00",
-        "dispatched_at": "2026-12-21T09:00:16.662011+00:00",
-        "lateness_seconds": 16.7,
+        "scheduled_at": "2026-12-28T09:00:00+00:00",
+        "dispatched_at": "2026-12-28T09:00:24.354100+00:00",
+        "lateness_seconds": 24.4,
         "kind": "on_time"
       },
       "failure_streak": 0
@@ -240,15 +240,15 @@
       "schedule_display": "0 * * * *",
       "repeat": {
         "times": null,
-        "completed": 2843
+        "completed": 2867
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-30T22:18:32.655185+00:00",
-      "next_run_at": "2026-12-27T10:00:00+00:00",
-      "last_run_at": "2026-12-27T09:00:27.501155+00:00",
+      "next_run_at": "2026-12-28T10:00:00+00:00",
+      "last_run_at": "2026-12-28T09:00:28.770071+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -258,8 +258,8 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-27T09:00:00+00:00",
-        "dispatched_at": "2026-12-27T09:00:24.353815+00:00",
+        "scheduled_at": "2026-12-28T09:00:00+00:00",
+        "dispatched_at": "2026-12-28T09:00:24.354100+00:00",
         "lateness_seconds": 24.4,
         "kind": "on_time"
       },
@@ -268,7 +268,7 @@
     {
       "id": "e9c107d608e9",
       "name": "post-diario-meta",
-      "prompt": "Flujo diario del skill meta-social-publisher para SIF Agent. 1) Averigua el dia de la semana en hora de Colombia y sigue la serie y el formato del calendario semanal del skill: lunes carrusel desde el blog; martes imagen; MIERCOLES REEL NARRADO a partir del carrusel del lunes; jueves plantilla o campo; VIERNES REEL NARRADO DE PRODUCTO; sabado y domingo imagen unica. 2) Para los Reels sigue la seccion Reels narrados del skill: una frase por diapositiva (maximo 11 palabras), sin voseo, sin mencionar los dias de la prueba gratuita, y usa siempre --verify. Todo Reel sale tambien como Short de YouTube: genera el Reel con --youtube-title (keyword al inicio, maximo 100 caracteres, termina en #Shorts, SIF Agent completo) y --youtube-description-file (keyword en la primera linea y el enlace con UTM de link --source youtube), como indica Textos de YouTube del skill. 3) Revisa el historial y el informe de metricas mas reciente y elige un tema que no se haya usado en las ultimas dos semanas, rotando verticales. 4) Redacta los textos solo con informacion verificable del articulo o del producto, sin cifras ni clientes inventados; Facebook lleva la URL con UTM e Instagram dice link en la bio. 5) Crea el borrador. 6) Revisa la imagen o portada: si hay manos o objetos deformados, mas de un celular o texto ilegible, regenera (maximo 3 intentos). Si el script rechaza el texto por voseo, reescribelo con tu y repite. 7) Entrega en este chat: formato, texto completo, URLs, id del borrador, duracion y resultado de la verificacion de audio si es Reel, y termina con: Responde \"publica ID\" para publicar en Facebook, Instagram y YouTube, o dime que cambiar. Si es Reel, incluye tambien el titulo y la descripcion de YouTube. NO publiques nada en este job: la publicacion solo ocurre cuando el usuario lo confirme en el chat.",
+      "prompt": "Flujo diario del skill meta-social-publisher para SIF Agent. 1) Averigua el dia de la semana en hora de Colombia y sigue la serie y el formato del calendario semanal del skill: lunes carrusel desde el blog; martes imagen; MIERCOLES REEL NARRADO a partir del carrusel del lunes; jueves plantilla o campo; VIERNES REEL NARRADO DE PRODUCTO; sabado y domingo imagen unica. 2) Para los Reels sigue la seccion Reels narrados del skill. La primera frase y el titular de la portada son un GANCHO: una pregunta o un problema concreto del cliente (nunca el nombre de la marca ni un saludo), y el cierre es un solo llamado a la accion. Elige el tema con la Prioridad de temas del skill. Una frase por diapositiva (maximo 11 palabras), sin voseo, sin mencionar los dias de la prueba gratuita, y usa siempre --verify. Todo Reel sale tambien como Short de YouTube: genera el Reel con --youtube-title (keyword al inicio, maximo 100 caracteres, termina en #Shorts, SIF Agent completo) y --youtube-description-file (keyword en la primera linea y el enlace con UTM de link --source youtube), como indica Textos de YouTube del skill. 3) Revisa el historial y el informe de metricas mas reciente y elige un tema que no se haya usado en las ultimas dos semanas, rotando verticales. 4) Redacta los textos solo con informacion verificable del articulo o del producto, sin cifras ni clientes inventados; Facebook lleva la URL con UTM e Instagram dice link en la bio. 5) Crea el borrador. 6) Revisa la imagen o portada: si hay manos o objetos deformados, mas de un celular o texto ilegible, regenera (maximo 3 intentos). Si el script rechaza el texto por voseo, reescribelo con tu y repite. 7) Entrega en este chat: formato, texto completo, URLs, id del borrador, duracion y resultado de la verificacion de audio si es Reel, y termina con: Responde \"publica ID\" para publicar en Facebook, Instagram y YouTube, o dime que cambiar. Si es Reel, incluye tambien el titulo y la descripcion de YouTube. NO publiques nada en este job: la publicacion solo ocurre cuando el usuario lo confirme en el chat.",
       "skills": [
         "meta-social-publisher"
       ],
@@ -326,7 +326,7 @@
     {
       "id": "dbdf0974b299",
       "name": "informe-semanal-redes",
-      "prompt": "Informe semanal de redes sociales de SIF Agent. Ejecuta con el skill meta-social-publisher: python3 ~/.hermes/skills/meta-social-publisher/scripts/meta_social.py insights --days 7. Resume en un mensaje corto para Telegram: seguidores de Instagram y Facebook, las publicaciones de la semana ordenadas por guardados, compartidos y comentarios, y que tema o formato funciono mejor. Si el informe trae avisos de datos no disponibles, mencionalos al final. No concluyas con menos de 4 publicaciones en el periodo. Cierra con 3 temas o formatos sugeridos para la semana siguiente. No modifiques topics.md ni publiques nada.",
+      "prompt": "Informe semanal de redes sociales de SIF Agent. Ejecuta con el skill meta-social-publisher: python3 ~/.hermes/skills/meta-social-publisher/scripts/meta_social.py insights --days 7. Resume en un mensaje corto para Telegram: seguidores de Instagram y Facebook, las publicaciones de la semana ordenadas por guardados, compartidos y comentarios, y que tema o formato funciono mejor. Si el informe trae avisos de datos no disponibles, mencionalos al final. No concluyas con menos de 4 publicaciones en el periodo. Cierra con 3 temas o formatos sugeridos para la semana siguiente. No modifiques topics.md ni publiques nada. Ademas ejecuta python3 ~/.hermes/skills/meta-social-publisher/scripts/youtube_publish.py stats --days 7 y agrega al informe la seccion YouTube (los 5 Shorts mas vistos y los de la semana), compara el promedio por Short con la meta de 300 a 1.000 vistas y recuerda que las visitas a la landing por red se revisan en GA4.",
       "skills": [
         "meta-social-publisher"
       ],
@@ -377,7 +377,50 @@
       "canonical_completions": [
         "0635f581a70440f1acd8148b8ca95172"
       ]
+    },
+    {
+      "id": "f8efa0c54406",
+      "name": "llm_balance_alert",
+      "prompt": "",
+      "skills": [],
+      "skill": null,
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": "llm_balance_alert.py",
+      "no_agent": true,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 13 * * *",
+        "display": "0 13 * * *"
+      },
+      "schedule_display": "0 13 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-12-27T15:35:54.780471+00:00",
+      "next_run_at": "2026-12-28T13:00:00+00:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "telegram",
+      "origin": null,
+      "enabled_toolsets": null,
+      "workdir": null
     }
   ],
-  "updated_at": "2026-12-27T09:30:26.497716+00:00"
+  "updated_at": "2026-12-28T09:30:26.565219+00:00"
 }
