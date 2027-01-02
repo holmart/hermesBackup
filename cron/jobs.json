@@ -78,15 +78,15 @@
       "schedule_display": "*/30 * * * *",
       "repeat": {
         "times": null,
-        "completed": 6459
+        "completed": 6507
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-19T20:50:22.091944+00:00",
-      "next_run_at": "2027-01-01T10:00:00+00:00",
-      "last_run_at": "2027-01-01T09:30:59.892581+00:00",
+      "next_run_at": "2027-01-02T10:00:00+00:00",
+      "last_run_at": "2027-01-02T09:30:59.956819+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -96,8 +96,8 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2027-01-01T09:30:00+00:00",
-        "dispatched_at": "2027-01-01T09:30:57.732234+00:00",
+        "scheduled_at": "2027-01-02T09:30:00+00:00",
+        "dispatched_at": "2027-01-02T09:30:57.732263+00:00",
         "lateness_seconds": 57.7,
         "kind": "on_time"
       },
@@ -240,15 +240,15 @@
       "schedule_display": "0 * * * *",
       "repeat": {
         "times": null,
-        "completed": 2963
+        "completed": 2987
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-30T22:18:32.655185+00:00",
-      "next_run_at": "2027-01-01T10:00:00+00:00",
-      "last_run_at": "2027-01-01T09:01:00.790909+00:00",
+      "next_run_at": "2027-01-02T10:00:00+00:00",
+      "last_run_at": "2027-01-02T09:01:00.656952+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -258,8 +258,8 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2027-01-01T09:00:00+00:00",
-        "dispatched_at": "2027-01-01T09:00:57.732691+00:00",
+        "scheduled_at": "2027-01-02T09:00:00+00:00",
+        "dispatched_at": "2027-01-02T09:00:57.732321+00:00",
         "lateness_seconds": 57.7,
         "kind": "on_time"
       },
@@ -290,35 +290,35 @@
       "schedule_display": "0 14 * * 1-5",
       "repeat": {
         "times": null,
-        "completed": 19
+        "completed": 20
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-12-07T01:57:04.839221+00:00",
-      "next_run_at": "2027-01-01T14:00:00+00:00",
-      "last_run_at": "2026-12-31T14:01:22.115353+00:00",
+      "next_run_at": "2027-01-04T14:00:00+00:00",
+      "last_run_at": "2027-01-01T14:01:23.247003+00:00",
       "last_status": "error",
       "last_error": "RuntimeError: HTTP 404: anthropic/claude-sonnet-4 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models",
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-12-31T14:01:22.115353+00:00",
+        "at": "2027-01-01T14:01:23.247003+00:00",
         "detail": "RuntimeError: HTTP 404: anthropic/claude-sonnet-4 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
       },
-      "failure_streak": 1,
+      "failure_streak": 2,
       "deliver": "telegram",
       "origin": null,
       "enabled_toolsets": null,
       "workdir": null,
       "fire_claim": null,
       "canonical_completions": [
-        "e42256ec135f42909ddee2b372c63ce5"
+        "965b66a0ff6a4ed59074b4e23de60e4a"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-12-31T14:00:00+00:00",
-        "dispatched_at": "2026-12-31T14:00:57.732055+00:00",
+        "scheduled_at": "2027-01-01T14:00:00+00:00",
+        "dispatched_at": "2027-01-01T14:00:57.732232+00:00",
         "lateness_seconds": 57.7,
         "kind": "on_time"
       }
@@ -401,15 +401,15 @@
       "schedule_display": "0 13 * * *",
       "repeat": {
         "times": null,
-        "completed": 4
+        "completed": 5
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-12-27T15:35:54.780471+00:00",
-      "next_run_at": "2027-01-01T13:00:00+00:00",
-      "last_run_at": "2026-12-31T13:01:01.948564+00:00",
+      "next_run_at": "2027-01-02T13:00:00+00:00",
+      "last_run_at": "2027-01-01T13:01:01.965509+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -421,13 +421,13 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-31T13:00:00+00:00",
-        "dispatched_at": "2026-12-31T13:00:57.731946+00:00",
+        "scheduled_at": "2027-01-01T13:00:00+00:00",
+        "dispatched_at": "2027-01-01T13:00:57.732127+00:00",
         "lateness_seconds": 57.7,
         "kind": "on_time"
       },
       "fire_claim": null
     }
   ],
-  "updated_at": "2027-01-01T09:30:59.903695+00:00"
+  "updated_at": "2027-01-02T09:30:59.967907+00:00"
 }
